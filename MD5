@@ -1,10 +1,10 @@
-8fab18a65d3cf41490cb5d80e79fd29b *DESCRIPTION
+79de03853a2be02d4e8c5ec561dba9c8 *DESCRIPTION
 2ea7e07e4f644b46e477865f0f28b759 *LICENSE
-c6124214709f1633582d288f618b0d29 *NAMESPACE
+ef9a45c2a10592e48cfd014124a99f80 *NAMESPACE
 4220406baad74b1da3a18768ca179696 *R/assemble_report.R
-53323d8ca8e933fcd56d7b767fcb2151 *R/document.R
+27cd22fa34f151cd8ace4d2e0f4906a1 *R/document.R
 e888e4e83f0e30fe71d08c09d28af645 *R/evaluate.R
-a69abe2fba5faf4326e05850e6b922b9 *R/import_packages.R
+83a9a100cf3f9dfadc8b8085330a8854 *R/import_packages.R
 b464b7317e70c15759f811210fab77de *R/initialise_state.R
 5789dcf0a52eef6317be2ff548ef055f *R/section_flower.R
 11a6246ec91916b640c0976225b6ac7b *R/section_stress.R
@@ -18,4 +18,4 @@ e1b33094843d747b68c68101c10fa4df *inst/example/cultivar.db
 04da4fe43c137b10683959e7391d7ee1 *man/document.Rd
 45cc75bb2ee41bf791db46726f5b4370 *man/evaluate.Rd
 ef10709fb8c75255750b72f7e57715ab *tests/testthat.R
-547ab555ab842d0ed11f83171ba1e475 *tests/testthat/test-document.R
+d63ab741ce5d6a74575354a3ef86b648 *tests/testthat/test-document.R
